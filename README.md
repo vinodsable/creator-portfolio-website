@@ -1,30 +1,76 @@
-# Vinod Sable — Creator Portfolio
+# Vinod Sable — Creator Portfolio Website
 
-A single-page portfolio for Vinod Sable, presenting web development services, selected practice projects, programming tutorials, experience and contact information.
+A modern, responsive personal portfolio website built to showcase my web development skills, projects, services, programming tutorials, and journey as a tech creator.
 
-## Features
+The website features a clean dark-themed interface, interactive animations, responsive layouts, and a contact form to make it easier for potential clients and collaborators to connect with me.
 
-- Responsive single-page layout with section navigation
-- Mobile navigation menu
-- Scroll-reveal effects and active navigation state
-- YouTube video cards with an embedded player modal
-- Contact form submission through Formspree
-- Desktop pointer effects and background particles
-- Reduced-motion support
+## 🚀 Live Demo
 
-## Technology
+**Live Website:**  
+https://vinodsable.github.io/creator-portfolio-website/
 
-- HTML5
-- CSS3 (custom properties, Grid, Flexbox and media queries)
-- Vanilla JavaScript (DOM APIs, Intersection Observer, Canvas and Fetch)
-- Google Fonts: Inter and Instrument Serif
-- Formspree for contact form handling
-- YouTube embed for tutorial playback
+**GitHub Repository:**  
+https://github.com/vinodsable/creator-portfolio-website
 
-## Project structure
+## 📸 Screenshots
+
+### Hero Section
+![Hero Section](screenshots/HeroSection.png)
+
+### Skills Section
+![Skills Section](screenshots/SkillSection.png)
+
+### Projects Section
+![Projects Section](screenshots/ProjectSection.png)
+
+### Contact Section
+![Contact Section](screenshots/ContactSection.png)
+
+### Mobile Responsive Design
+![Mobile Responsive](screenshots/Mobile.png)
+
+## ✨ Features
+
+- Responsive single-page portfolio layout.
+- Modern dark-themed user interface.
+- Mobile-friendly navigation menu.
+- Smooth scrolling and active navigation highlighting.
+- Scroll-reveal animations.
+- Interactive background particles and desktop pointer effects.
+- YouTube video cards with an embedded player modal.
+- Contact form integration using Formspree.
+- Dedicated sections for About, Skills, Projects, Services, and Contact.
+- Reduced-motion accessibility support.
+- Optimized layouts for different screen sizes.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling, animations, Grid, Flexbox and responsive design |
+| JavaScript | Interactions and dynamic functionality |
+| Google Fonts | Inter and Instrument Serif typography |
+| Formspree | Contact form handling |
+| YouTube Embed | Tutorial video playback |
+| Git & GitHub | Version control and project hosting |
+| GitHub Pages | Website deployment |
+
+## 📂 Project Structure
 
 ```text
 creator-portfolio-website/
+│
+├── images/
+│   └── profile.jpg
+│
+├── screenshots/
+│   ├── ContactSection.png
+│   ├── HeroSection.png
+│   ├── Mobile.png
+│   ├── ProjectSection.png
+│   └── SkillSection.png
+│
 ├── index.html
 ├── style.css
 ├── script.js
@@ -32,42 +78,68 @@ creator-portfolio-website/
 └── .gitignore
 ```
 
-Add the profile image at `images/profile.jpg` if you want it displayed in the hero section. The page hides the image if the file is unavailable.
+## ⚙️ Run Locally
 
-## Run locally
+Follow these steps to run the project on your computer.
 
-No build step or package installation is required.
+**1. Clone the repository**
 
-1. Download or clone the repository.
-2. Open `index.html` in a browser, or serve the folder with a local static server.
-3. Keep `index.html`, `style.css` and `script.js` in the same directory.
+```bash
+git clone https://github.com/vinodsable/creator-portfolio-website.git
+```
 
-## Deployment
+**2. Navigate to the project directory**
 
-This project is static and can be hosted on GitHub Pages.
+```bash
+cd creator-portfolio-website
+```
 
-1. Push the project files to a GitHub repository.
-2. In the repository, open **Settings → Pages**.
-3. Select the deployment branch and the repository root as the source.
-4. Save and wait for GitHub Pages to publish the site.
+**3. Open the project**
 
-The Open Graph URL currently points to `https://vinodsable.github.io/creator-portfolio-website/`. Update it if the repository or published URL changes.
+Open `index.html` directly in your browser or use the VS Code Live Server extension.
 
-## Configuration and content to review
+No additional dependencies or build tools are required.
 
-- **Video entries:** Update the video IDs in the `videoItems` array in `script.js`. The current six entries share the same YouTube ID, so they currently open the same video.
-- **Project links:** Replace the generic GitHub links in the project cards in `index.html` with the actual live demo and repository URLs.
-- **Contact details:** Replace `contact@demo-creator.com` and the generic social profile links in `index.html` with the correct public contact details.
-- **Formspree:** The form uses the endpoint currently present in `index.html`. Confirm that it belongs to the intended Formspree account before publishing.
-- **Profile image:** Add the real image at `images/profile.jpg`.
+## 📬 Contact Form
 
-## Verification notes
+The website uses Formspree to handle contact form submissions.
 
-The JavaScript file passes a Node.js syntax check. The project files and local references were reviewed. A live browser session, external Formspree submission, YouTube playback, and deployed GitHub Pages behavior were not available for end-to-end verification.
+Visitors can submit their:
 
-## Author
+- Name
+- Email address
+- Message
 
-Vinod Sable — [GitHub](https://github.com/vinodsable)
+To use your own contact form, configure your Formspree endpoint in `index.html`.
 
-# creator-portfolio-website
-A responsive personal portfolio website for a web developer and tech content creator, built with HTML, CSS, and JavaScript. Features interactive animations, YouTube video integration, dark-themed UI, and a contact form.
+## 🎥 YouTube Integration
+
+The portfolio includes interactive video cards that allow visitors to watch programming tutorials through an embedded YouTube player modal.
+
+Video IDs can be updated in the `videoItems` array inside `script.js`.
+
+## 🌐 Deployment
+
+This project is deployed using GitHub Pages.
+
+To deploy your own version:
+
+1. Fork or clone this repository.
+2. Push your changes to GitHub.
+3. Navigate to repository Settings.
+4. Open the Pages section.
+5. Select the deployment branch.
+6. Choose the root directory.
+7. Save and wait for deployment.
+
+## 👨‍💻 About Me
+
+Hi, I'm **Vinod Sable**, a B.Sc. Computer Science student, Web Developer, and Tech Content Creator.
+
+I enjoy building responsive websites, exploring new technologies, and teaching programming to beginners through YouTube and Instagram.
+
+My current focus is improving my development skills, working on real-world projects, and building my journey towards becoming a professional software developer and entrepreneur.
+
+⭐ If you find this project interesting, consider giving the repository a star!
+
+**Built with ❤️ by Vinod Sable**
