@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinod Sable | Web Developer &amp; Tech Creator</title>
+<meta name="description" content="Vinod Sable - web developer building fast HTML, CSS and JavaScript websites, and creator of beginner-friendly coding tutorials.">
+<meta name="theme-color" content="#120a06">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vinod Sable | Web Developer &amp; Tech Creator">
+<meta property="og:description" content="Vinod Sable builds responsive websites and shares beginner-friendly programming tutorials.">
+<meta property="og:url" content="https://vinodsable.github.io/creator-portfolio-website/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Vinod Sable | Web Developer &amp; Tech Creator">
+<meta name="twitter:description" content="Web developer and tech creator sharing practical programming tutorials.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader"><div class="loader-mark">V<i>S</i></div><div class="loader-bar"><span></span></div></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+
+<header class="header" id="header">
+  <a href="#home" class="logo">Vinod <i>Sable</i></a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="btn btn-sm magnetic">Contact</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+<section class="hero-wrap" id="home">
+  <div class="hero">
+    <div class="hero-photo">
+      <div class="spot"></div>
+      <img src="images/profile.jpg" alt="Vinod Sable" class="avatar" width="500" height="600">
+    </div> 
+    <div class="hero-text">
+      <span class="status"><b></b>Available for projects</span>
+      <h1 class="split">Hi, I'm <em>Vinod.</em></h1>
+      <p class="role">Web developer &amp; tech creator</p>
+      <p class="lead">I build fast, clean websites with HTML, CSS and JavaScript, and teach beginners how to code in simple Hinglish.</p>
+      <div class="btn-group">
+        <a href="#projects" class="btn magnetic">View my projects</a>
+        <a href="#contact" class="btn btn-dark magnetic">Contact me</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container two-col">
+    <div class="reveal about-visual"><div class="code-card"><span class="dots"><i></i><i></i><i></i></span>
+<pre><code><b>const</b> vinod = {
+  role: <u>"BSc CS student"</u>,
+  learning: [<u>"Java"</u>, <u>"React"</u>],
+  goal: <u>"Build my own IT company"</u>
+};</code></pre></div></div>
+    <div class="reveal">
+      <h2>A student who ships.</h2>
+      <p>I'm a 5th-semester BSc Computer Science student. I started with a basic laptop, a lot of questions and a plan: learn by building real things, then teach what I learn.</p>
+      <p>Today I make websites, share programming tutorials on YouTube and Instagram, and I'm working towards freelancing full-time and building an IT company.</p>
+      <div class="facts"><div><strong>5th</strong><span>Semester, BSc CS</span></div><div><strong>3+</strong><span>Portfolio projects</span></div><div><strong>Weekly</strong><span>Tutorials</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="skills">
+  <div class="container">
+    <div class="reveal head"><h2>My skills</h2><p>What I use to build, and what I'm learning next.</p></div>
+    <div class="skills">
+      <div class="skill reveal"><div><b>HTML5</b><span>Proficient</span></div><i style="--w:92%"></i></div>
+      <div class="skill reveal"><div><b>CSS3 &amp; Responsive design</b><span>Proficient</span></div><i style="--w:88%"></i></div>
+      <div class="skill reveal"><div><b>JavaScript</b><span>Proficient</span></div><i style="--w:82%"></i></div>
+      <div class="skill reveal"><div><b>Git &amp; GitHub</b><span>Comfortable</span></div><i style="--w:68%"></i></div>
+      <div class="skill reveal"><div><b>Java</b><span>Learning</span></div><i style="--w:40%"></i></div>
+      <div class="skill reveal"><div><b>Video &amp; content creation</b><span>Growing</span></div><i style="--w:70%"></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+    <div class="reveal head"><h2>Services</h2><p>Simple, clear work for small businesses and creators.</p></div>
+    <div class="cards">
+      <article class="card tilt reveal"><span class="ico">&#127760;</span><h3>Business websites</h3><p>Responsive sites for cafes, shops and local services that load fast and look professional.</p></article>
+      <article class="card tilt reveal"><span class="ico">&#128100;</span><h3>Portfolio &amp; landing pages</h3><p>A personal brand page or a single landing page that turns visitors into enquiries.</p></article>
+      <article class="card tilt reveal"><span class="ico">&#128295;</span><h3>Website fixes</h3><p>Broken layout, mobile issues or a slow page? I'll debug and improve what you already have.</p></article>
+      <article class="card tilt reveal"><span class="ico">&#127909;</span><h3>Coding tutorials</h3><p>Sponsored tutorials and workshops that teach your tool or product to beginners.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="projects">
+  <div class="container">
+    <div class="reveal head"><h2>Featured projects</h2><p>Practice projects I built end to end.</p></div>
+    <div class="projects">
+      <article class="project reveal"><div class="shot s1"><div class="mock"><i></i><i></i><i></i></div></div>
+        <div class="pbody"><h3>E-commerce website</h3><p>Amazon and Flipkart style store with product grid, cart and responsive layout.</p>
+        <div class="tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <div class="btn-group"><a class="btn btn-sm" href="https://github.com" target="_blank" rel="noopener">Live demo</a><a class="btn btn-sm btn-dark" href="https://github.com" target="_blank" rel="noopener">GitHub</a></div></div></article>
+      <article class="project reveal"><div class="shot s2"><div class="mock"><i></i><i></i><i></i></div></div>
+        <div class="pbody"><h3>Cafe business website</h3><p>Demo restaurant site with menu, gallery and contact section for my Fiverr gig.</p>
+        <div class="tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <div class="btn-group"><a class="btn btn-sm" href="https://github.com" target="_blank" rel="noopener">Live demo</a><a class="btn btn-sm btn-dark" href="https://github.com" target="_blank" rel="noopener">GitHub</a></div></div></article>
+      <article class="project reveal"><div class="shot s3"><div class="mock"><i></i><i></i><i></i></div></div>
+        <div class="pbody"><h3>Creator portfolio</h3><p>This site: animated portfolio with a YouTube video modal and working contact form.</p>
+        <div class="tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <div class="btn-group"><a class="btn btn-sm" href="#home">Live demo</a><a class="btn btn-sm btn-dark" href="https://github.com" target="_blank" rel="noopener">GitHub</a></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="videos">
+  <div class="container">
+    <div class="reveal head"><h2>Popular tutorials</h2><p>Tap a video to watch it here.</p></div>
+    <div class="videos" id="videoGrid"></div>
+  </div>
+</section>
+
+<section class="section alt" id="experience">
+  <div class="container narrow">
+    <div class="reveal head"><h2>My experience</h2><p>My journey so far, in order.</p></div>
+    <ol class="timeline">
+      <li class="reveal"><time>Year 1</time><h3>Started coding</h3><p>Learned HTML and CSS on a basic laptop and built my first static pages.</p></li>
+      <li class="reveal"><time>Year 2</time><h3>JavaScript and real projects</h3><p>Built interactive sites, a login form and my first portfolio page.</p></li>
+      <li class="reveal"><time>Year 3</time><h3>Creator and freelancer</h3><p>Started teaching on YouTube and Instagram, set up Fiverr and LinkedIn, and began learning Java.</p></li>
+      <li class="reveal"><time>Next</time><h3>First clients</h3><p>Landing my first freelance projects and growing towards my own IT company.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="reveal head"><h2>Testimonials</h2><p>Real feedback only. Here is where it will live.</p></div>
+    <div class="cards two">
+      <blockquote class="card reveal"><p>"Replace this card with a real comment from a viewer or classmate you helped. Keep it short and specific."</p><cite>Your first reviewer</cite></blockquote>
+      <div class="card cta-card reveal"><h3>Be my first client</h3><p>I'm taking on my first projects at a friendly price, and I'll go the extra mile to earn a great review.</p><a href="#contact" class="btn btn-sm magnetic">Start a project</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="contact">
+  <div class="container two-col">
+    <div class="reveal">
+      <h2>Let's build something.</h2>
+      <p>Have a project, a collaboration or a question? Send a message and I'll reply soon.</p>
+      <p><strong>Email:</strong> <a href="mailto:contact@demo-creator.com">contact@demo-creator.com</a></p>
+      <div class="socials">
+        <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <form action="https://formspree.io/f/xbgddkyn" method="POST" class="reveal" id="form">
+      <label for="name">Name</label><input type="text" id="name" name="name" required autocomplete="name">
+      <label for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email">
+      <label for="msg">Message</label><textarea id="msg" name="message" rows="4" required></textarea>
+      <button type="submit" class="btn magnetic">Send message</button>
+      <p class="form-note" id="formNote" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container foot">
+    <a href="#home" class="logo">Vinod <i>Sable</i></a>
+    <nav aria-label="Footer"><a href="#about">About</a><a href="#projects">Projects</a><a href="#videos">Tutorials</a><a href="#contact">Contact</a></nav>
+    <p>&copy; 2026 Vinod Sable. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video player" aria-hidden="true">
+  <div class="modal-box">
+    <button class="close" id="closeBtn" aria-label="Close video">&times;</button>
+    <div class="ratio"><iframe id="player" title="Video player" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>
+  </div>
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>
